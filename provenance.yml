@@ -11,6 +11,9 @@ artifacts:
   _scaffold/meditech-rate-limits.yml:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/meditech-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/meditech-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
@@ -19,6 +22,9 @@ artifacts:
     evidence: declared in the artifact
   authentication/meditech-greenfield-oauth.yml:
     method: harvested
+    evidence: declared in the artifact
+  billing-api/meditech-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   certification/observations-2026-11-11.jsonl:
     method: unknown
@@ -122,6 +128,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -137,7 +146,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -209,12 +218,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/meditech-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/meditech-llms.txt:
     method: generated
     evidence: carries an API Evangelist house phrase
+  marketplaces/meditech-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/meditech-mcp.yml:
     method: derived
     evidence: declared in the artifact
@@ -275,6 +293,9 @@ artifacts:
     evidence: declared in the artifact
   plans/meditech-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/meditech-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   privacy/meditech-privacy-policy.yml:
     method: harvested
